@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: todo-test-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: todo-test-app
+  template:
+    metadata:
+      labels:
+        app: todo-test-app
+    spec:
+      containers:
+      - name: todo-test-app
+        image: shivamdubeyagra/todo-test-app:1
+        ports:
+        - containerPort: 3000
+        env:
+        - name: DB_URL
+          value: "mongodb://localhost:27017"
+        - name: PORT
+          value: "3000"
