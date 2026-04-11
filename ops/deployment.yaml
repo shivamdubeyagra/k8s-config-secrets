@@ -19,6 +19,12 @@ spec:
         - containerPort: 3000
         env:
         - name: DB_URL
-          value: "mongodb://localhost:27017"
+          valueFrom:
+            configMapKeyRef:
+              name: todo-test-app-config
+              key: DB_URL
         - name: PORT
-          value: "3000"
+          valueFrom:
+            configMapKeyRef:
+              name: todo-test-app-config
+              key: PORT

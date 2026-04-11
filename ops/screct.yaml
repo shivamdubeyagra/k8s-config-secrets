@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: todo-test-app-secret
+type: Opaque
+data:
+  DB_URL: bW9uZ29kYjovL2xvY2FsaG9zdDo0NDM=
