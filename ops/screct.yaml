@@ -4,4 +4,4 @@ metadata:
   name: todo-test-app-secret
 type: Opaque
 data:
-  DB_URL: bW9uZ29kYjovL2xvY2FsaG9zdDo0NDM=
+  env: REJfVVJMPUxTSkRGO0xTSkZEO1NKREY7SlM7REZKUztERjtTSkRGClBPUlQ9NDAwMApKV1Q9U0xLREpGO0xTSkRGO0xKU0RGO0xEU0pGO0xTREpGO1NESkY7U0RKRjtTREpGUwo=

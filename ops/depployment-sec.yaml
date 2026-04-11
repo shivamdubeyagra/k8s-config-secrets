@@ -17,14 +17,12 @@ spec:
         image: shivamdubeyagra/todo-test-app:1
         ports:
         - containerPort: 3000
-        env:
-        - name: DB_URL
-          valueFrom:
-            secretKeyRef:
-              name: todo-test-app-secret
-              key: DB_URL
-        - name: PORT
-          valueFrom:
-            configMapKeyRef:
-              name: todo-test-app-config
-              key: PORT
+        volumeMounts:
+        - name: env-config
+          mountPath: /app/.env
+          subPath: env
+      volumes:
+      - name: env-config
+        secret:
+          secretName: todo-test-app-secret
+        
